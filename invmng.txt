@@ -1,0 +1,62 @@
+Pre-Requirements: Visual Studio Code, MongoDB, Node.js,MERN
+
+1. create invmng(folder) in desktop or any other location
+
+2. npx create-react-app invmngapp
+	To download react files using command(it may take a while)
+	wait until it shows "Happy hacking!"
+
+3. windows+r
+	mongod (to start mongodb engine)
+		================================
+		if not working
+		C:\Users\sdeep>cd \
+		C:\>mkdir data
+		C:\>mkdir data\db
+		C:\>mongod
+		================================
+
+4.windows+r
+	mongosh (to start mongodb shell)
+	test> show dbs
+
+5. Go to inmng folder,
+	Create invmngserver folder(No need to go inside server folder)
+	In folder path, type "cmd"
+	In terminal enter code .(to open code in vs code)
+
+6. Open terminal in vs code
+	cd invmngserver
+	npm i -y
+    	npm install express cors mongoose
+		To download Express files using command
+
+7. Create server.js inside invmngserver folder and code inside it
+	Inside of server.js file {const express(get, put, post, delete), mongoose(mongodb, schema, model), cors}
+		C:\Users\sdeep\OneDrive\Desktop\invmng\invmngserver\server.js
+	To run server.js (server) "cd invmngserver" and "node server.js"
+	============================================
+	if server is not working
+    		delete type:common js from package.json
+    
+	inside server
+	Remove-Item -Recurse -Force node_modules
+	Remove-Item -Force package-lock.json
+
+	if first command throws error run only second
+	now
+	npm install express mongoose cors
+	==============================================
+
+8. To start frontend code inside app.js
+		C:\Users\sdeep\OneDrive\Desktop\invmng\invmngapp\src\App.js
+		C:\Users\sdeep\OneDrive\Desktop\invmng\invmngapp\src\App.css
+		C:\Users\sdeep\OneDrive\Desktop\invmng\invmngapp\src\invmngform.js
+	to run app.js (frontend) "cd invmngapp" and "npm start"
+
+9. open mongodb compass as database
+	connect to localhost:27017
+	Create a .env file in your server directory with:
+	MONGODB_URI=mongodb://127.0.0.1:27017/inventorydb
+	PORT=5000
+	NODE_ENV=development
